@@ -22,7 +22,6 @@ cleanup:
 
 modules:
   - mcl_localplayer.yaml
-  - libzip.yaml
   - shared-modules/luajit/luajit.json
 
   - name: luanti
